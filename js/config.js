@@ -7,7 +7,7 @@ window.XROCKET_CONFIG = {
 
   // === РЕАЛЬНАЯ ОТПРАВКА ЗАЯВОК В TELEGRAM ===
   // 1. Вставьте токен бота от @BotFather:
-  tgBotToken: "9058022045:AAFVrwI_w6otJg6vNeQwQOiZrvn0LvntmXU",
+  tgBotToken: "9143882697:AAH1JT5awvii-DxXCUiLI1bGJtrC0cMw3Qg",
   // 2. Ваш Chat ID (уже заполнен):
   tgChatId: "1317386923",
 
